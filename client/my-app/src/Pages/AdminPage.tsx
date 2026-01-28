@@ -1,10 +1,13 @@
+import { useNavigate } from "react-router-dom";
+
 const AdminPage = () => {
+  const navigate=useNavigate()
   return (
     <>
     <h1>Admin</h1>
-    <button>Pending</button>
-    <button>Approved</button>
-    <button>reject</button>
+    <button onClick={(()=>navigate("/pending"))}>Pending</button>
+    <button onClick={(()=>navigate("/approved"))}>Approved</button>
+    
     </>
   );
 };

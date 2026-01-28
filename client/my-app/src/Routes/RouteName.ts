@@ -6,8 +6,11 @@ export const RouteName = {
   HomePage: "/homepage",
   Superlogin: "/superlogin",
   Employer: "/employer",
+  Pending:"/pending",
+  Accepted:"/approved",
   // ManageDashboard:"/manager-dashboard",
   User: "user",
   Manager: "manager",
   Admin: "admin",
+  
 };

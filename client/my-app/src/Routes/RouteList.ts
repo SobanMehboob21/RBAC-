@@ -11,16 +11,20 @@ import AdminPage from "../Pages/AdminPage";
 
 import { RouteName } from "./RouteName";
 import ManageDashboard from "../ManageDashboard";
+import PendingCheck from "../Pages/Admin/PendingCheck";
+import ApprovedCheck from "../Pages/Admin/ApprovedCheck";
 
-export const RouteList = [ 
+export const RouteList = [
   // Public Routes
   { path: RouteName.Home, element: Home },
   { path: RouteName.Signup, element: Signup },
   { path: RouteName.Login, element: Login },
   { path: RouteName.HomePage, element: HomePage },
   { path: RouteName.Employer, element: SuperLogin },
+  { path: RouteName.Pending, element: PendingCheck },
+  { path: RouteName.Accepted, element: ApprovedCheck },
   // { path: RouteName.ManageDashboard, element: ManageDashboard},
-  // // 
+  // //
   // { path: RouteName.Employer, element:EmployerSignup },
 
   // All Protected Routes under root "/"

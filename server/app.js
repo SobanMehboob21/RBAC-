@@ -21,6 +21,7 @@ app.use("/api/auth",authRoute)
 
 app.use("/api/user",  UsersRoute)
 
-app.use("/api/request",verifyToken,ManagerRoute)
+app.use("/api/request",ManagerRoute)
+
 
 export default app;

@@ -20,7 +20,6 @@ export const sendManagerRequest = async (req, res) => {
       name,
       objective,
       message,
-   
     });
 
     const updatedUser = await User.findByIdAndUpdate(
