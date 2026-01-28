@@ -9,7 +9,7 @@ const UserPage = () => {
   return (
     <>
       <h1>Welcome Normal User</h1>
-      {/* <button onClick={(()=>navigate("/employer"))} >Become an employer</button> */}
+      <button onClick={(()=>navigate("/employer"))} >Become an employer</button>
     </>
   );
 };

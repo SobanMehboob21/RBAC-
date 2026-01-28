@@ -30,6 +30,7 @@ const UserSchema = new Schema(
       enum: ["pending", "approved", "rejected", null],
       default: null,
     },
+    
   },
   { timestamps: true },
 );

@@ -3,13 +3,14 @@ import Signup from "../auth/Signup";
 import { Home } from "../Home";
 import { HomePage } from "../HomePage";
 import SuperLogin from "../SuperLogin";
-
+// import EmployerSignup from "../EmployerSignup";
 import ProtectedRoute from "../components/ProtectedRoute";
 import UserPage from "../Pages/UserPage";
 import ManagerPage from "../Pages/ManagerPage";
 import AdminPage from "../Pages/AdminPage";
 
 import { RouteName } from "./RouteName";
+import ManageDashboard from "../ManageDashboard";
 
 export const RouteList = [ 
   // Public Routes
@@ -17,8 +18,10 @@ export const RouteList = [
   { path: RouteName.Signup, element: Signup },
   { path: RouteName.Login, element: Login },
   { path: RouteName.HomePage, element: HomePage },
-  { path: RouteName.Superlogin, element: SuperLogin },
-  // { path: RouteName.Employer, element: ManagerPage },
+  { path: RouteName.Employer, element: SuperLogin },
+  // { path: RouteName.ManageDashboard, element: ManageDashboard},
+  // // 
+  // { path: RouteName.Employer, element:EmployerSignup },
 
   // All Protected Routes under root "/"
   {
