@@ -14,10 +14,14 @@ const ManagerDataSchema = new Schema(
       type: String,
       required: true,
     },
+    applicantId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+      required: true,
+    },
   },
   { timestamp: true },
 );
 
-
-const ManagerData=mongoose.model("ManagerData",ManagerDataSchema)
-export default ManagerData
+const ManagerData = mongoose.model("ManagerData", ManagerDataSchema);
+export default ManagerData;
