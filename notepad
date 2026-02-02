@@ -1,10 +1,4 @@
-signup and login are working
-admin is working
-the req for become the manager is going to admin
 
-now:
-  i have to change the role from user to manager ...and if the role is manager when user logged in again ..the manager icon
-   is shown from where he can post the jobs  
-    i have to work on accept and reject..if accept show the accept into approved page...
-    where the roles can be search (search field) or changed
-  
+
+**work on reject btn...and move from pending to approve where we can change the role again
+

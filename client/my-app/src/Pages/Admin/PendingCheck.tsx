@@ -20,12 +20,11 @@ const PendingCheck = () => {
     }
   };
 
- // 1. Ensure the function receives the id
 const AcceptData = async (userId:any) => { 
   try {
     const token = localStorage.getItem("token");
     
-    // Check if userId actually exists before sending
+    
     if (!userId) {
       console.error("No User ID found for this request");
       return;
@@ -33,14 +32,14 @@ const AcceptData = async (userId:any) => {
 
     const res = await axios.patch(
       "http://localhost:3000/api/request/accepting-requests",
-      { userId: userId }, // This sends { userId: "..." } to req.body
+      { userId: userId }, 
       {
         headers: { Authorization: `Bearer ${token}` },
       }
     );
     
     console.log("Success:", res.data);
-    fetchData(); // Refresh the list after accepting
+    fetchData(); 
   } catch (error:any) {
     console.log("Error details:", error.response?.data);
   }

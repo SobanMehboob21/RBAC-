@@ -4,8 +4,6 @@ import cors from "cors";
 import authRoute from "./routes/auth.routes.js";
 import UsersRoute from "./routes/user.routes.js";
 import ManagerRoute from './routes/manager.route.js'
-import verifyToken from "./middleware/auth.middleware.js";
-
 
 dotenv.config();
 

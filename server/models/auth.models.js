@@ -1,4 +1,3 @@
-// models/User.js (or auth.models.js)
 import mongoose, { Schema } from "mongoose";
 
 const UserSchema = new Schema(

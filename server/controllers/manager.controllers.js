@@ -43,17 +43,16 @@ export const sendManagerRequest = async (req, res) => {
   }
 };
 
-// manager.controllers.js
 export const AcceptReq = async (req, res) => {
   try {
-    const { userId } = req.body; // Get ID from front-end request
+    const { userId } = req.body; 
 
     if (!userId) {
       return res.status(400).json({ message: "User ID is required" });
     }
 
     const updatedUser = await User.findByIdAndUpdate(
-      userId, // Update the applicant, NOT req.user.id
+      userId, 
       {
         role: "manager",
         managerRequest: "approved",

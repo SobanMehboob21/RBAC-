@@ -2,6 +2,7 @@ import axios from "axios";
 import React, { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
+
 export default function Login() {
   const navigate = useNavigate();
   const [isForm, setIsForm] = useState({
@@ -24,21 +25,19 @@ export default function Login() {
     setIsError(false);
 
     try {
-      // ← Ye teeno cheezein zaroor add karo
       const res = await axios.post(
         "http://localhost:3000/api/auth/login",
         {
-          email: isForm.email.trim(), // trim extra spaces
-          password: isForm.password, // direct object bhejo
+          email: isForm.email.trim(),
+          password: isForm.password,
         },
         {
           headers: {
-            "Content-Type": "application/json", // ye zaroor add karo
+            "Content-Type": "application/json",
           },
         },
       );
 
-      // Success
       console.log("Login Success:", res.data);
 
       localStorage.setItem("token", res.data.token);
@@ -46,15 +45,14 @@ export default function Login() {
 
       const role = res.data.user.role;
       if (role === "admin") navigate("/admin");
-      else if (role === "manager") navigate("/manager");
+      else if (role === "manager") navigate("/user"); //.//////////////...//
       else navigate("/user");
     } catch (error: any) {
       console.error("Login Error:", error.response?.data || error.message);
 
-     
       const msg = error.response?.data?.message || "Invalid email or password";
       alert(msg);
-      console.log(msg.error)
+      console.log(msg.error);
 
       setIsError(true);
     } finally {
